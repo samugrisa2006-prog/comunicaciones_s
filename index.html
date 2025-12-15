@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formación en Comunicaciones — Portafolio</title>
+  <link rel="stylesheet" href="ruta/estilos.css">
+  <style>
+    :root{--bg:#f5f7fb;--card:#ffffff;--accent:#0b67b2;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#111}
+    header{background:linear-gradient(90deg,#0b67b2 0%, #2ea6f6 100%); color:white; padding:36px 18px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    h1{margin:0 0 6px;font-weight:700;font-size:clamp(20px,3.2vw,34px)}
+    p.lead{margin:0;font-size:15px;opacity:.95}
+
+    nav{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:rgba(255,255,255,.95);text-decoration:none;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.06)}
+
+    main{padding:28px 0}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:22px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+
+    section h2{margin-top:0}
+
+    /* Introducción */
+    .intro p{line-height:1.6}
+
+    /* Temática */
+    .topic ul{padding-left:18px}
+
+    /* Tipos de comunicación - reflexión */
+    .reflect p{line-height:1.6}
+
+    /* Integrantes */
+    .members{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+    .member{display:flex;gap:12px;align-items:flex-start}
+    .avatar{width:64px;height:64px;border-radius:12px;flex-shrink:0;background:#eef6ff;display:grid;place-items:center;font-weight:700;color:var(--accent)}
+    .member h3{margin:0;font-size:16px}
+    .member p{margin:6px 0 0;color:var(--muted);font-size:14px}
+
+    /* Evidencias */
+    .evidence-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+    .evidence{padding:12px;border-radius:10px;background:#fafbff;border:1px solid rgba(11,103,178,0.06)}
+    .evidence small{display:block;color:var(--muted);margin-top:8px}
+
+    /* Reflexiones personales */
+    .reflections .reflection{margin-bottom:12px}
+
+    footer{margin-top:28px;padding:18px 0;color:var(--muted);font-size:14px}
+
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Portafolio: Competencia en Comunicaciones</h1>
+      <p class="lead">Proyecto final donde se evidencia lo trabajado en la formación sobre comunicación.</p>
+      <nav>
+        <a href="#introduccion">Introducción</a>
+        <a href="#tematica">Temática</a>
+        <a href="#tipos">Tipos de comunicación</a>
+        <a href="#evidencias">Evidencias</a>
+        <a href="#integrantes">Integrantes</a>
+        <a href="#reflexiones">Reflexiones</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <div>
+        <!-- Introducción -->
+        <section id="introduccion" class="card intro">
+          <h2>¿Qué es la comunicación y por qué es importante?</h2>
+          <p>La comunicación es el proceso mediante el cual se intercambia información entre individuos o grupos a través de un código común —verbal, no verbal o escrito— para generar entendimiento. Es fundamental porque permite coordinar acciones, tomar decisiones, construir relaciones profesionales y personales y facilitar la transmisión de conocimiento. En el contexto de Análisis y Desarrollo de Software, la comunicación efectiva reduce errores, mejora la calidad del producto y facilita la interacción con clientes y usuarios.</p>
+        </section>
+
+        
+
+        <!-- Temática vista -->
+        <section id="tematica" class="card topic" style="margin-top:18px">
+          <h2>Temática vista en la formación</h2>
+          <p>Durante la formación abordamos distintos temas clave:</p>
+          <ul>
+            <li>Modelos de comunicación: emisor, receptor, canal y mensaje.</li>
+            <li>Comunicación verbal y no verbal.</li>
+            <li>Comunicación asertiva y escucha activa.</li>
+            <li>Herramientas y canales digitales para el trabajo colaborativo.</li>
+          </ul>
+        </section>
+
+        <!-- Tipos de comunicación - reflexión del reto -->
+        <section id="tipos" class="card reflect" style="margin-top:18px">
+          <h2>Tipos de comunicación </h2>
+          <ul>
+            <li><strong>Comunicación verbal:</strong> es directa y permite aclaraciones inmediatas; es clave en reuniones y presentaciones.</li>
+            <li><strong>Comunicación no verbal:</strong> incluye gestos y postura; complementa y, a veces, contradice el mensaje hablado.</li>
+            <li><strong>Comunicación escrita:</strong> exige claridad y estructura: en la documentación técnica y correos se debe ser concreto y profesional.</li>
+            <li><strong>Comunicación visual:</strong> uso de diagramas, prototipos y gráficos para transmitir ideas complejas con rapidez.</li>
+          </ul>
+          <p>Aprendimos que combinar estos tipos, según el contexto, mejora la comprensión y la efectividad del equipo. </p>
+        </section>
+
+        <!-- Evidencias de trabajos -->
+        <section id="evidencias" class="card" style="margin-top:18px">
+          <h2>Evidencia de los trabajos</h2>
+          <p>A continuación hay una colección de evidencias </p>
+
+          <div class="evidence-list">
+
+            <div class="evidence">
+              <strong>Evidencias — Esteban Pérez</strong>
+              <div class="img-container" style="margin-top:8px">
+                <img src="img/WhatsApp Image 2025-12-05 at 6.48.37 PM.jpeg" alt="Evidencia Esteban 1">
+              </div>
+              <small>Documento de ejercicios y actividades entregadas por Esteban.</small>
+            </div>
+
+            <div class="evidence">
+              <strong>Evidencias — Esteban Pérez</strong>
+              <div class="img-container" style="margin-top:8px">
+                <img src="img/WhatsApp Image 2025-12-05 at 6.49.10 PM.jpeg" alt="Evidencia Esteban 2">
+              </div>
+            </div>
+
+            <div class="evidence">
+              <strong>Evidencias — Esteban Pérez</strong>
+              <div class="img-container" style="margin-top:8px">
+                <img src="img/WhatsApp Image 2025-12-05 at 6.49.45 PM.jpeg" alt="Evidencia Esteban 3">
+              </div>
+            </div>
+
+            <div class="evidence">
+              <strong>Evidencias — Samuel Grizales</strong>
+              <div style="margin-top:8px">
+                <a href="https://drive.google.com/drive/folders/1gjn2Rg33p0VvAfC-WkfLElgjg7vAXnVS?usp=sharing" target="_blank">Abrir carpeta pública de Samuel en Google Drive</a>
+                <small>Archivos en la carpeta pública (ejemplos): <em>_Metalinguistica.pdf</em>, <em>2 _ TALLER TIPOS DE COMUNICACIÓN_sl.docx</em>, <em>La Sapa caramelo.pdf</em></small>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Reflexiones personales -->
+        <section id="reflexiones" class="card reflections" style="margin-top:18px">
+        <h2>Reflexiones</h2>
+
+        <div class="reflection">
+            <h3>Reflexion #1</h3>
+            <p>Reflexión: Aprendí a estructurar mensajes técnicos para que sean claros y concisos</p>
+        </div>
+
+          <div class="reflection">
+            <h3>Reflexion #2</h3>
+            <p>Reflexión: La escucha activa y la retroalimentación constructiva mejoraron el trabajo en equipo y la resolución de conflictos.</p>
+          </div>
+
+          <div class="reflection">
+            <h3>Reflexion #3</h3>
+            <p>Reflexión: La combinación de comunicación visual y escrita facilitó la transmisión de ideas técnicas a públicos no especializados.</p>
+          </div>
+        </section>
+
+        <!-- Reflexión única de Samuel Grizales (sobre comunicación) -->
+        <section id="reflexiones-samuel" class="card reflections" style="margin-top:12px">
+          <h2>Reflexiones — Samuel Grizales</h2>
+
+          <div class="reflection">
+            <h3>Reflexión</h3>
+            <p>En clase vimos comunicación pasiva, agresiva y asertiva; antes yo mantenia callado en el salon cuando llegue y a veces eso complicaba el trabajo en grupo. Ahora creo que la asertiva es la más útil: decir lo que pienso con respeto y escuchar al otro ayuda a resolver las cosas sin peleas. estoy implementando el a hablar claro pero sin imponerme, y funciona mejor para el equipo.</p>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Barra lateral: integrantes y descripción breve -->
+      <aside>
+        <div class="card">
+          <h2 id="integrantes">Integrantes</h2>
+          <div class="members">
+            <div class="member">
+              <div class="avatar">E1</div>
+              <div>
+                <h3>Esteban Pérez</h3>
+                <p>Responsable: redacción del informe y compilación de evidencias.</p>
+              </div>
+            </div>
+
+            <div class="member">
+              <div class="avatar">SG</div>
+              <div>
+                <h3>Samuel Grizales</h3>
+                <p>Responsable: investigación, diseño de materiales y evidencias personales.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+
+    <footer>
+      <div class="card">
+        <strong></strong> 
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Navegación suave
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      })
+    })
+  </script>
+</body>

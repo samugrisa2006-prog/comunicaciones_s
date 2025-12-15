@@ -1,0 +1,27 @@
+.evidence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.evidence {
+  background: #f7f7f7;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.img-container {
+  margin-top: 8px;
+  width: 100%;
+  max-width: 350px; /* tamaño del contenedor */
+  overflow: hidden;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+}
+
+.img-container img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
